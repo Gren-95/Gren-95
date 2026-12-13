@@ -144,7 +144,7 @@ I'm **Gren95**, a Junior Developer and IT Operations Specialist at [JELD-WEN Ees
 | [sonic-siphon](https://github.com/Gren-95/sonic-siphon) | Web app for downloading YouTube videos as MP3 |
 | [tailboard](https://github.com/Gren-95/tailboard) | Self-hosted homelab dashboard |
 | [ha-elering-ee](https://github.com/Gren-95/ha-elering-ee) | Home Assistant integration for Estonian electricity prices |
-| [java-gui-calculator](https://github.com/Gren-95/java-gui-calculator) | GUI calculator built in Java |
+| [vikk-java-gui-calculator](https://github.com/Gren-95/vikk-java-gui-calculator) | GUI calculator built in Java |
 | [esc2pipe](https://github.com/Gren-95/esc2pipe) | Fish shell plugin to insert a pipe on ESC keypress |
 
 ---

@@ -134,10 +134,6 @@ I'm **Gren95**, a Junior Developer and IT Operations Specialist at [JELD-WEN Ees
 ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat&logo=anthropic&logoColor=white)
 ![Cursor](https://img.shields.io/badge/-Cursor-000000?style=flat&logo=cursor&logoColor=white)
 
----
-
-## Stats
-
 <div align="center">
 
 [![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/gren-95?cardType=level-alternate&preferLogin=false&Background=0d1117&Border=33ccff&Title=ffffff&Text=ffffff&Ring=33ccff&Fire=33ccff&Stats=ffffff)](https://git.io/awesome-stats-card)

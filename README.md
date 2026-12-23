@@ -136,48 +136,6 @@ I'm **Gren95**, a Junior Developer and IT Operations Specialist at [JELD-WEN Ees
 
 ---
 
-## Projects
-
-| Repository | Description |
-|------------|-------------|
-| [hyprland-dots](https://github.com/Gren-95/hyprland-dots) | Hyprland + Quickshell desktop, Tailwind Stone palette |
-| [sonic-siphon](https://github.com/Gren-95/sonic-siphon) | Web app for downloading YouTube videos as MP3 |
-| [tailboard](https://github.com/Gren-95/tailboard) | Self-hosted homelab dashboard |
-| [ha-elering-ee](https://github.com/Gren-95/ha-elering-ee) | Home Assistant integration for Estonian electricity prices |
-| [vikk-java-gui-calculator](https://github.com/Gren-95/vikk-java-gui-calculator) | GUI calculator built in Java |
-| [esc2pipe](https://github.com/Gren-95/esc2pipe) | Fish shell plugin to insert a pipe on ESC keypress |
-
----
-
-## Languages
-
-| Language | Level |
-|----------|-------|
-| Estonian | Native |
-| English  | Professional working proficiency |
-
----
-
-## Education
-
-| Years | School | Programme |
-|-------|--------|-----------|
-| 2026 - present | [Tallinna Tehnikaülikool](https://taltech.ee/) | Arukad süsteemid ja rakendusinfotehnoloogia (professional higher education) |
-| 2024 - 2026 | [Viljandi Kutsehariduskeskus](https://vikk.ee/) | Junior Developer, EQF level 4 |
-| 2021 - 2024 | [Rakvere Ametikool](https://rak.ee/) | Junior IT Systems Specialist, EQF level 4 |
-
----
-
-## Work
-
-| Years | Company | Role |
-|-------|---------|------|
-| Apr 2026 - present | JELD-WEN Eesti AS | Junior Developer & IT Operations Specialist |
-| Sep 2024 - Mar 2026 | JELD-WEN Eesti AS | Web Developer *(internship)* |
-| Feb 2023 - Aug 2024 | JELD-WEN Eesti AS | IT Support Technician *(2 internships)* |
-
----
-
 ## Stats
 
 <div align="center">
